@@ -48,7 +48,7 @@ jobs:
         run: pytest
       - name: Build report
         run: wfai report --out reports/workforce-ai-report.html --audit reports/audit-log.jsonl
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: workforce-ai-report
           path: reports/
